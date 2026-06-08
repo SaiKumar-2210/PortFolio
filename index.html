@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kumar Reddy — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of B. Sai Kumar Reddy — Full Stack Developer specializing in React, Next.js, Node.js, FastAPI, Docker and cloud technologies." />
+  <meta name="keywords" content="Sai Kumar Reddy, Full Stack Developer, React, Next.js, Node.js, Portfolio" />
+  <meta name="author" content="B. Sai Kumar Reddy" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════ SPACE BACKGROUND ═══════════════════ -->
+  <div class="stars-container">
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+  </div>
+
+  <!-- ═══════════════════ CURSOR GLOW ═══════════════════ -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ═══════════════════ NAVIGATION ═══════════════════ -->
+  <nav class="navbar" id="navbar">
+    <!-- Logo removed -->
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#education" class="nav-link">Education</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+      <li><a href="https://drive.google.com/file/d/1wS3i4EDzYyTe9yOa3uROlJqmTJE1cwj8/view?usp=drive_link" target="_blank" rel="noopener" class="nav-link" style="color: var(--accent-bright); font-weight: 600;"><i class="fa-solid fa-file-pdf" style="margin-right: 6px;"></i>Resume</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ═══════════════════ HERO SECTION ═══════════════════ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for Opportunities
+      </div>
+      <h1 class="hero-name">
+        <span class="hero-greeting">Hi, I'm</span>
+        <span class="hero-title">Sai Kumar<br/>Reddy</span>
+      </h1>
+      <p class="hero-subtitle">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </p>
+      <p class="hero-desc">
+        Building scalable full-stack applications with modern technologies.<br/>
+        Passionate about crafting elegant solutions to complex problems.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="https://drive.google.com/file/d/1wS3i4EDzYyTe9yOa3uROlJqmTJE1cwj8/view?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">
+          <span>View Resume</span>
+          <i class="fa-solid fa-file-pdf"></i>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/sai-kumar-reddy-6aa71828b" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=saikumar22102005@gmail.com" target="_blank" rel="noopener" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://saikumar.co.in" target="_blank" rel="noopener" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SHINE SEPARATOR ═══════════════════ -->
+  <div class="shine-separator">
+    <div class="shine-line"></div>
+  </div>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">01</span>
+        <h2 class="section-title">About Me</h2>
+        <div class="section-title-line"></div>
+      </div>
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>
+            I'm a <strong>Computer Science & Engineering</strong> student at 
+            <strong>Vardhaman College of Engineering</strong>, specializing in Data Science. 
+            I build full-stack web applications that are performant, scalable, and user-friendly.
+          </p>
+          <p>
+            From cloud-hosted game servers to AI-powered document generators, I love tackling 
+            challenging problems and turning ideas into production-ready products. My toolkit spans 
+            the modern JavaScript ecosystem, Python backends, and cloud infrastructure.
+          </p>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-target="3">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Projects Shipped</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="8">0</span><span class="stat-plus">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="8.66" data-decimal="true">0</span>
+              <span class="stat-label">CGPA</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-info-cards">
+          <div class="info-card">
+            <i class="fa-solid fa-location-dot"></i>
+            <div>
+              <span class="info-label">Location</span>
+              <span class="info-value">Hyderabad, India</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-graduation-cap"></i>
+            <div>
+              <span class="info-label">Education</span>
+              <span class="info-value">B.Tech CSE (Data Science)</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-phone"></i>
+            <div>
+              <span class="info-label">Phone</span>
+              <span class="info-value">+91 9063563072</span>
+            </div>
+          </div>
+          <div class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <span class="info-label">Email</span>
+              <span class="info-value">saikumar22102005@gmail.com</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SHINE SEPARATOR ═══════════════════ -->
+  <div class="shine-separator">
+    <div class="shine-line"></div>
+  </div>
+
+  <!-- ═══════════════════ SKILLS ═══════════════════ -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">02</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="section-title-line"></div>
+      </div>
+      <div class="skills-grid reveal">
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-code"></i>
+            <h3>Languages</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">Java</span>
+            <span class="skill-tag">C</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-palette"></i>
+            <h3>Frontend</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">React.js</span>
+            <span class="skill-tag">Next.js</span>
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-server"></i>
+            <h3>Backend & APIs</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Node.js</span>
+            <span class="skill-tag">Express.js</span>
+            <span class="skill-tag">FastAPI</span>
+            <span class="skill-tag">REST APIs</span>
+            <span class="skill-tag">WebSockets</span>
+            <span class="skill-tag">JWT Auth</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-database"></i>
+            <h3>Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">MongoDB</span>
+            <span class="skill-tag">MySQL</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-cloud"></i>
+            <h3>Cloud & DevOps</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Docker</span>
+            <span class="skill-tag">Microsoft Azure</span>
+            <span class="skill-tag">Linux</span>
+            <span class="skill-tag">PM2</span>
+            <span class="skill-tag">Cloudinary</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-category-header">
+            <i class="fa-solid fa-brain"></i>
+            <h3>Core CS</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">DSA</span>
+            <span class="skill-tag">OOP</span>
+            <span class="skill-tag">DBMS</span>
+            <span class="skill-tag">Operating Systems</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SHINE SEPARATOR ═══════════════════ -->
+  <div class="shine-separator">
+    <div class="shine-line"></div>
+  </div>
+
+  <!-- ═══════════════════ PROJECTS ═══════════════════ -->
+  <section class="section" id="projects">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">03</span>
+        <h2 class="section-title">Projects</h2>
+        <div class="section-title-line"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1: CraftHost -->
+        <article class="project-card reveal" data-project="crafthost">
+          <div class="project-card-glow"></div>
+          <div class="project-preview">
+            <img src="assets/crafthost.png" alt="CraftHost — Cloud Minecraft Hosting Platform" loading="lazy" />
+            <div class="project-preview-overlay">
+              <a href="https://crafthost.saikumar.co.in" target="_blank" rel="noopener" class="preview-link-btn" onclick="event.stopPropagation()">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-body-top">
+              <div>
+                <h3 class="project-title">CraftHost</h3>
+                <p class="project-tagline">Cloud Game Server Platform</p>
+              </div>
+              <div class="project-meta">
+                <span class="project-year">2025</span>
+                <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener" class="project-link-icon" title="GitHub" onclick="event.stopPropagation()">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-tech-stack">
+              <span>React</span><span>Node.js</span><span>Docker</span><span>WebSockets</span><span>Azure</span><span>PM2</span>
+            </div>
+            <button class="btn-details" onclick="openProjectModal('crafthost')">
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 2: Nexura -->
+        <article class="project-card reveal" data-project="nexura">
+          <div class="project-card-glow"></div>
+          <div class="project-preview">
+            <img src="assets/nexura.png" alt="Nexura — Full Stack E-Commerce Platform" loading="lazy" />
+            <div class="project-preview-overlay">
+              <a href="https://nexura-rho.vercel.app/" target="_blank" rel="noopener" class="preview-link-btn" onclick="event.stopPropagation()">
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                <span>Live Demo</span>
+              </a>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-body-top">
+              <div>
+                <h3 class="project-title">Nexura</h3>
+                <p class="project-tagline">Full Stack E-Commerce Platform</p>
+              </div>
+              <div class="project-meta">
+                <span class="project-year">2025</span>
+                <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener" class="project-link-icon" title="GitHub" onclick="event.stopPropagation()">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-tech-stack">
+              <span>React 18</span><span>FastAPI</span><span>MongoDB</span><span>Razorpay</span><span>Cloudinary</span>
+            </div>
+            <button class="btn-details" onclick="openProjectModal('nexura')">
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Project 3: AI Research Paper Generator -->
+        <article class="project-card reveal" data-project="airesearch">
+          <div class="project-card-glow"></div>
+          <div class="project-preview">
+            <img src="assets/ai_research.png" alt="AI Research Paper Generator" loading="lazy" />
+            <div class="project-preview-overlay">
+              <div class="preview-link-btn preview-link-disabled">
+                <i class="fa-solid fa-clock"></i>
+                <span>Coming Soon</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-body-top">
+              <div>
+                <h3 class="project-title">AI Research Generator</h3>
+                <p class="project-tagline">Full Stack AI Application</p>
+              </div>
+              <div class="project-meta">
+                <span class="project-year">2025</span>
+                <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener" class="project-link-icon" title="GitHub" onclick="event.stopPropagation()">
+                  <i class="fa-brands fa-github"></i>
+                </a>
+              </div>
+            </div>
+            <div class="project-tech-stack">
+              <span>Next.js</span><span>MongoDB</span><span>Gemini API</span><span>Google Auth</span><span>Zod</span>
+            </div>
+            <button class="btn-details" onclick="openProjectModal('airesearch')">
+              <span>View Details</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECT DETAIL MODAL ═══════════════════ -->
+  <div class="modal-overlay" id="projectModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-content" id="modalContent">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════ SHINE SEPARATOR ═══════════════════ -->
+  <div class="shine-separator">
+    <div class="shine-line"></div>
+  </div>
+
+  <!-- ═══════════════════ EDUCATION ═══════════════════ -->
+  <section class="section" id="education">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">04</span>
+        <h2 class="section-title">Education</h2>
+        <div class="section-title-line"></div>
+      </div>
+      <div class="education-timeline reveal">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Vardhaman College of Engineering</h3>
+              <span class="timeline-date">Aug 2023 — May 2027</span>
+            </div>
+            <p class="timeline-degree">B.Tech in Computer Science & Engineering (Data Science)</p>
+            <div class="timeline-details">
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</span>
+              <span class="timeline-gpa"><i class="fa-solid fa-star"></i> CGPA: 8.66</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <h3>Narayana Junior College</h3>
+              <span class="timeline-date">Aug 2021 — May 2023</span>
+            </div>
+            <p class="timeline-degree">Intermediate in MPC</p>
+            <div class="timeline-details">
+              <span class="timeline-location"><i class="fa-solid fa-location-dot"></i> Hyderabad, India</span>
+              <span class="timeline-gpa"><i class="fa-solid fa-star"></i> CGPA: 9.1</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SHINE SEPARATOR ═══════════════════ -->
+  <div class="shine-separator">
+    <div class="shine-line"></div>
+  </div>
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">05</span>
+        <h2 class="section-title">Get in Touch</h2>
+        <div class="section-title-line"></div>
+      </div>
+      <div class="contact-grid reveal">
+        <div class="contact-text">
+          <p>I'm always open to discussing new opportunities, collaborations, or just a friendly chat about technology. Let's connect!</p>
+          <div class="contact-methods">
+            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=saikumar22102005@gmail.com" target="_blank" rel="noopener" class="contact-method">
+              <div class="contact-method-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <span class="contact-method-label">Email</span>
+                <span class="contact-method-value">saikumar22102005@gmail.com</span>
+              </div>
+            </a>
+            <a href="tel:+919063563072" class="contact-method">
+              <div class="contact-method-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <span class="contact-method-label">Phone</span>
+                <span class="contact-method-value">+91 9063563072</span>
+              </div>
+            </a>
+            <a href="https://linkedin.com/in/sai-kumar-reddy-6aa71828b" target="_blank" rel="noopener" class="contact-method">
+              <div class="contact-method-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+              <div>
+                <span class="contact-method-label">LinkedIn</span>
+                <span class="contact-method-value">Sai Kumar Reddy</span>
+              </div>
+            </a>
+            <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener" class="contact-method">
+              <div class="contact-method-icon"><i class="fa-brands fa-github"></i></div>
+              <div>
+                <span class="contact-method-label">GitHub</span>
+                <span class="contact-method-value">SaiKumar-2210</span>
+              </div>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <input type="text" id="formName" placeholder=" " required />
+            <label for="formName">Your Name</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <input type="email" id="formEmail" placeholder=" " required />
+            <label for="formEmail">Your Email</label>
+            <div class="form-line"></div>
+          </div>
+          <div class="form-group">
+            <textarea id="formMessage" rows="4" placeholder=" " required></textarea>
+            <label for="formMessage">Your Message</label>
+            <div class="form-line"></div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <span>Send Message</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ FOOTER ═══════════════════ -->
+  <footer class="footer">
+    <div class="shine-separator"><div class="shine-line"></div></div>
+    <div class="container footer-content">
+      <p class="footer-text">
+        Designed & Built by <strong>Sai Kumar Reddy</strong> &copy; 2025
+      </p>
+      <div class="footer-socials">
+        <a href="https://github.com/SaiKumar-2210" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+        <a href="https://linkedin.com/in/sai-kumar-reddy-6aa71828b" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=saikumar22102005@gmail.com" target="_blank" rel="noopener"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
